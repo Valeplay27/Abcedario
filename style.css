@@ -1,0 +1,229 @@
+body {
+    background: radial-gradient(circle at top, rgba(67, 100, 247, 0.12), transparent 30%),
+                linear-gradient(180deg, #05070e 0%, #0c1220 100%);
+    color: #f8fafc;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    padding: 0;
+}
+
+.card {
+    background: rgba(9, 15, 28, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 22px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.22);
+    height: 240px;
+    overflow: hidden;
+    perspective: 1100px;
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.card-inner {
+    border-radius: 22px;
+    height: 100%;
+    position: relative;
+    transform-origin: center;
+    transform-style: preserve-3d;
+    transition: transform 0.55s ease;
+    width: 100%;
+    will-change: transform;
+}
+
+/* Gira la tarjeta y cambia el borde a verde brillante al activarse */
+.card.volteada .card-inner {
+    transform: rotateY(180deg);
+}
+
+.card-frente, .card-dorso {
+    align-items: center;
+    backdrop-filter: blur(12px);
+    background: rgba(20, 28, 47, 0.92);
+    backface-visibility: hidden;
+    border-radius: 22px;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    justify-content: center;
+    left: 0;
+    padding: 16px;
+    position: absolute;
+    top: 0;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+    width: 100%;
+}
+
+.card-frente {
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.card-dorso {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    justify-content: center;
+    padding: 18px 16px;
+    transform: rotateY(180deg);
+}
+
+.card.volteada {
+    border-color: rgba(16, 185, 129, 0.6);
+}
+
+.card.volteada .card-dorso {
+    border-color: #10b981;
+    box-shadow: 0 0 18px rgba(16, 185, 129, 0.25);
+}
+
+.card-frente h1 {
+    color: #e2e8f0;
+    font-size: 58px;
+    letter-spacing: 0.04em;
+    margin: 0;
+}
+
+.card-dorso {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    justify-content: center;
+    padding: 18px 16px;
+    transform: rotateY(180deg);
+}
+
+.card-dorso img {
+    border-radius: 16px;
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.18);
+    height: 110px;
+    object-fit: cover;
+    width: 110px;
+}
+
+.card-dorso h3 {
+    color: #8df2c8;
+    font-size: 16px;
+    font-weight: 700;
+    margin: 0;
+    text-align: center;
+}
+
+.card-dorso h3 {
+    color: #10b981;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0;
+    text-align: center;
+}
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    margin: 30px 0 10px;
+}
+
+.filters button {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 999px;
+    color: #dbeafe;
+    cursor: pointer;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    padding: 10px 26px;
+    transition: all 0.25s ease;
+}
+
+.filters button:hover,
+.filters button.active {
+    background: linear-gradient(135deg, rgba(52, 144, 220, 0.95), rgba(29, 78, 216, 0.95));
+    border-color: rgba(67, 100, 247, 0.9);
+    box-shadow: 0 14px 25px rgba(46, 134, 193, 0.18);
+    color: #fff;
+    transform: translateY(-1px);
+}
+
+.grid-cards {
+    display: grid;
+    gap: 22px;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    margin: 0 auto;
+    max-width: 1200px;
+    padding: 12px 20px 30px;
+}
+
+.logo {
+    background: linear-gradient(135deg, #62b0ff 0%, #c084fc 100%);
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-align: center;
+    text-transform: uppercase;
+    width: 100%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.navbar {
+    align-items: center;
+    background-color: rgba(8, 12, 20, 0.96);
+    backdrop-filter: blur(18px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    display: flex;
+    justify-content: space-between;
+    gap: 18px;
+    padding: 18px 30px;
+}
+
+.progress {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 999px;
+    color: #e2e8f0;
+    font-weight: 600;
+    padding: 10px 16px;
+}
+
+#contador {
+    color: #34d399;
+    font-weight: 800;
+}
+
+.team-section {
+    background-color: #080b12;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    margin-top: 50px;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.team-section h3 {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.team-section .inner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.team-section .member {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 999px;
+    color: #cbd5e1;
+    font-size: 0.95rem;
+    padding: 10px 16px;
+}

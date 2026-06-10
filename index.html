@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abecedario Interactivo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Abecedario Interactivo</div>
+        <div class="progress">Letras descubiertas: <span id="contador">0</span>/26</div>
+    </nav>
+
+    <div class="filters">
+        <button class="active" onclick="filtrar('todas', this)">Todas</button>
+        <button onclick="filtrar('vocales', this)">Vocales</button>
+    </div>
+
+    <main class="grid-cards">
+        
+        <div class="card" data-tipo="vocal" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>A</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="https://images.unsplash.com/photo-1550258987-190a2d41a8ba?w=150" alt="Aguacate">
+                    <h3>Aguacate</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>B</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="https://images.unsplash.com/photo-1568430462989-44163eb1752f?w=150" alt="Ballena">
+                    <h3>Ballena</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>C</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=150" alt="Casa">
+                    <h3>Casa</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>D</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="https://images.unsplash.com/photo-1570481662006-a3a1374699e8?w=150" alt="Delfín">
+                    <h3>Delfín</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-tipo="vocal" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>E</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?w=150" alt="Elefante">
+                    <h3>Elefante</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>F</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?w=150" alt="Flor">
+                    <h3>Flor</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>G</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=150" alt="Gato">
+                    <h3>Gato</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>H</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=150" alt="Hamburguesa">
+                    <h3>Hamburguesa</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-tipo="vocal" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>I</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="https://images.unsplash.com/photo-1589656966895-2f33e7653819?w=150" alt="Iguana">
+                    <h3>Iguana</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>J</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="https://images.unsplash.com/photo-1534080391025-44799e9d6d73?w=150" alt="Jirafa">
+                    <h3>Jirafa</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>K</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="https://images.unsplash.com/photo-1591824438708-ce405f36ba3d?w=150" alt="Koala">
+                    <h3>Koala</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>L</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=150" alt="León">
+                    <h3>León</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>M</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=150" alt="Mesa">
+                    <h3>Mesa</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>N</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="https://images.unsplash.com/photo-1611080626919-7cf5a9dbab5b?w=150" alt="Naranja">
+                    <h3>Naranja</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-tipo="vocal" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>O</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="https://images.unsplash.com/photo-1530595467537-0b5996c41f2d?w=150" alt="Oso">
+                    <h3>Oso</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>P</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=150" alt="Perro">
+                    <h3>Perro</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>Q</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?w=150" alt="Queso">
+                    <h3>Queso</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>R</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="https://images.unsplash.com/photo-1542156822-6924d1a71aba?w=150" alt="Rana">
+                    <h3>Rana</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>S</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="https://images.unsplash.com/photo-1531353826977-0941b4779a1c?w=150" alt="Sol">
+                    <h3>Sol</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>T</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="https://images.unsplash.com/photo-1598439210625-5067c578f3f6?w=150" alt="Tigre">
+                    <h3>Tigre</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-tipo="vocal" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>U</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="https://images.unsplash.com/photo-1537084642907-629340c7e09e?w=150" alt="Uvas">
+                    <h3>Uvas</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>V</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="https://images.unsplash.com/photo-1551446591-142875a901a1?w=150" alt="Vaca">
+                    <h3>Vaca</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>W</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="https://images.unsplash.com/photo-1618895509401-5322baf955d9?w=150" alt="Waffle">
+                    <h3>Waffle</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>X</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="https://images.unsplash.com/photo-1528750955925-53f58e24ebfa?w=150" alt="Xilófono">
+                    <h3>Xilófono</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>Y</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=150" alt="Yogurt">
+                    <h3>Yogurt</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>Z</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="https://images.unsplash.com/photo-1501705388883-4ed8a543392c?w=150" alt="Zorro">
+                    <h3>Zorro</h3>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="team-section">
+        <h3>Equipo de Rescate</h3>
+        <div class="inner">
+            <span class="member">Ana Alvarado</span>
+            <span class="member">Valeria Gutiérrez</span>
+            <span class="member">Equipo ABC</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
